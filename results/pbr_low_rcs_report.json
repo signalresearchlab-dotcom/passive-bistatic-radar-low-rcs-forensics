@@ -1,0 +1,14 @@
+{
+  "system": "Passive Bistatic Radar (PBR) \u2014 100 MHz Illuminator of Opportunity",
+  "sample_rate_hz": 2000000.0,
+  "cpi_duration_ms": 50.0,
+  "eca_clutter_suppression_db": 39.91,
+  "true_bistatic_range_km": 6.3,
+  "detected_bistatic_range_km": 6.3,
+  "range_error_m": 0.0,
+  "true_doppler_hz": 140.0,
+  "detected_doppler_hz": 140.0,
+  "doppler_error_hz": 0.0,
+  "bistatic_velocity_ms": 420.0,
+  "post_eca_caf_snr_db": 55.69
+}
