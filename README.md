@@ -14,3 +14,11 @@ An industrial-grade **Passive Bistatic Radar (PBR) & Counter-Low-Observable DSP 
 * `tests/test_pbr_engine.py` — Automated unit tests verifying clutter suppression and zero-error range/Doppler lock.
 * `results/pbr_low_rcs_caf_dashboard.png` — 4-panel pre/post-ECA Range-Doppler CAF heatmaps and range/velocity cuts.
 * `results/pbr_low_rcs_report.json` — Quantitative PBR detection & clutter cancellation report.
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
