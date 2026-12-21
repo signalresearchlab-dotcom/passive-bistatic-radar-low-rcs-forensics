@@ -25,4 +25,4 @@ An industrial-grade **Passive Bistatic Radar (PBR) & Counter-Low-Observable DSP 
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/passive-bistatic-radar-low-rcs-forensics/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
